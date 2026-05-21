@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Welcome to React Router!
 
 A modern, production-ready template for building full-stack React applications using React Router.
@@ -85,3 +86,7 @@ This template comes with [Tailwind CSS](https://tailwindcss.com/) already config
 ---
 
 Built with ❤️ using React Router.
+=======
+# unit-converter
+A simple and intuitive web application to convert various units of measurement including length, weight, temperature, and more.
+>>>>>>> 83c391ee20ab239991a24f6e428a1c6208862980
